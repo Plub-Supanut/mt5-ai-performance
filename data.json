@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-02T13:10:59+07:00",
+  "generated_at": "2026-12-02T13:11:20+07:00",
   "account": {
     "broker": "Exness USC (Cent)",
     "mode": "AI_TRADER",
     "status": "RUNNING",
     "balance_usc": 2094.82,
-    "equity_usc": 2084.05,
+    "equity_usc": 2083.92,
     "equity_usd": 20.84,
-    "margin_free_usc": 2081.73,
+    "margin_free_usc": 2081.6,
     "peak_equity_usc": 2511.77,
     "target_usc": 8000.0,
     "floor_usc": 1250.0,
     "progress_pct": 26.05,
-    "daily_pnl_pct": -2.26,
+    "daily_pnl_pct": -2.27,
     "daily_limit_pct": -4.0,
     "open_positions_count": 1,
     "max_open_positions": 4,
@@ -76,11 +76,11 @@
       "recommended_size_mult": 1.0
     },
     "daily_budget": {
-      "daily_loss_used_pct": 2.26,
-      "remaining_daily_loss_pct": 1.74,
-      "remaining_daily_loss_usc": 37.05,
-      "max_single_trade_risk_pct": 0.7,
-      "max_single_trade_risk_usc": 14.82
+      "daily_loss_used_pct": 2.27,
+      "remaining_daily_loss_pct": 1.73,
+      "remaining_daily_loss_usc": 36.92,
+      "max_single_trade_risk_pct": 0.69,
+      "max_single_trade_risk_usc": 14.77
     },
     "stoploss_guard_24h_count": 7,
     "low_profit_pairs_advisory": [
@@ -2736,18 +2736,6 @@
   },
   "equity_snapshots": [
     {
-      "ts": "2026-11-28T17:17:41+07:00",
-      "balance_usc": 2158.18,
-      "equity_usc": 2165.07,
-      "margin_free_usc": 2099.67,
-      "peak_equity_usc": 2511.77,
-      "open_positions": 2,
-      "pending_orders": 1,
-      "open_risk_usc": 18.78,
-      "daily_pnl_pct": 0.89,
-      "status": "RUNNING"
-    },
-    {
       "ts": "2026-11-28T17:18:32+07:00",
       "balance_usc": 2158.18,
       "equity_usc": 2165.46,
@@ -5134,6 +5122,18 @@
       "open_risk_usc": 16.0,
       "daily_pnl_pct": -2.26,
       "status": "RUNNING"
+    },
+    {
+      "ts": "2026-12-02T13:11:20+07:00",
+      "balance_usc": 2094.82,
+      "equity_usc": 2083.92,
+      "margin_free_usc": 2081.6,
+      "peak_equity_usc": 2511.77,
+      "open_positions": 1,
+      "pending_orders": 0,
+      "open_risk_usc": 16.0,
+      "daily_pnl_pct": -2.27,
+      "status": "RUNNING"
     }
   ],
   "open_positions": [
@@ -5143,14 +5143,14 @@
       "side": "BUY",
       "volume": 0.17,
       "price_open": 27341.26,
-      "price_current": 27277.89,
+      "price_current": 27277.14,
       "sl": 27247.17,
       "tp": 27466.2,
-      "profit_usc": -10.77,
+      "profit_usc": -10.9,
       "risk_usc": 16.0,
       "open_time_utc": "2026-12-02 04:11",
       "reason": "AI setup",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     }
   ],
   "pending_orders": [],
@@ -5179,7 +5179,7 @@
       "original_sl": 85.619,
       "original_tp": 86.48,
       "entry_reason": "H4/H1/M15 BULL aligned, VWAP/EMA20 pullback bounce, spr/ATR 0.07, ADR 21%, TP below PDH 86.515",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4826430087,
@@ -5205,7 +5205,7 @@
       "original_sl": 3611.82,
       "original_tp": 3570.63,
       "entry_reason": "H4/H1/M15 BEAR aligned, M15 retest rejection at 3603.6, EV +0.24R",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4827740281,
@@ -5231,7 +5231,7 @@
       "original_sl": 60080.0,
       "original_tp": 59300.0,
       "entry_reason": "H4/M15 BEAR aligned (M15 ADX 29.1, damiani TRADE), 02:30 sweep 60053.77 rejected at 02:45 below EMA20, pullback to EMA20; Tactical 0.5% size, TP 59300 (~1.9R) above PDL within p50",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4826822146,
@@ -5257,7 +5257,7 @@
       "original_sl": 59853.89,
       "original_tp": 59180.0,
       "entry_reason": "AI setup",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4825652658,
@@ -5283,7 +5283,7 @@
       "original_sl": 7393.0,
       "original_tp": 7427.6,
       "entry_reason": "H4/H1/M15 BULL aligned (H1 ADX 28.8), ADR 48.2% fresh, clean M15 bull bar above EMA20; sized down 0.8% for StoplossGuard",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4824475008,
@@ -5309,7 +5309,7 @@
       "original_sl": 27125.0,
       "original_tp": 27365.0,
       "entry_reason": "Grade B+ Tactical: H4/H1 BULL + ADR 47.7% fresh; BUY STOP above VWAP/EMA50 (27205) to confirm buyer reclaim after 15:00 PMI flush, avoiding knife-catching",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4822612350,
@@ -5335,7 +5335,7 @@
       "original_sl": 1700.0,
       "original_tp": 1718.0,
       "entry_reason": "Grade B+ Tactical pullback to EMA20/double-bottom 1706.50 in H1/M15 BULL STRONG_TREND (ADR 66.5%, risk 0.35% with 0.65x streak mult)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4822577551,
@@ -5361,7 +5361,7 @@
       "original_sl": 27262.2,
       "original_tp": 27428.55,
       "entry_reason": "Grade B+ Tactical: H4/H1/M15 BULL aligned (ADX 25.8, CHOP 36.8, Damiani TRADE, ADR 45.9%), M15 pullback to 27305 with 62% lower-wick rejection above EMA20, positive EV (+0.068R / TM +0.153R), sized at 0.52% for loss-streak recovery",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4822217525,
@@ -5387,7 +5387,7 @@
       "original_sl": 2.0054,
       "original_tp": 2.0092,
       "entry_reason": "Grade B+ Tactical: H4/H1/M15 BULL aligned, pullback to EMA20 with M15 lower-wick rejection (61%), Damiani TRADE, positive EV (+0.006R / TM +0.054R), EUR strongest 4h",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4810784206,
@@ -5413,7 +5413,7 @@
       "original_sl": 50953.6,
       "original_tp": 51095.9,
       "entry_reason": "H4/H1/M15 BULL aligned, TTM squeeze + VIX -12.9%, plan EV +0.053R / TM +0.157R, tactical size within 0.58% daily budget cap",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4812385159,
@@ -5439,7 +5439,7 @@
       "original_sl": 2.39893,
       "original_tp": 2.40155,
       "entry_reason": "Grade B+ Tactical: H4/H1/M15 BULL aligned, pullback into EMA20/50 value zone, Damiani TRADE, ADR 62.1%, positive EV (+0.022R / TimeMachine +0.122R), NZD weak 24h",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4811080841,
@@ -5465,7 +5465,7 @@
       "original_sl": 1.30917,
       "original_tp": 1.30722,
       "entry_reason": "Grade B+ Tactical: H4/H1/M15 BEAR aligned, M15 05:00 bearish rejection off EMA50 (1.30913), ADR 39.9%, positive EV (+0.015R / TimeMachine +0.068R), DXY 104.12 + USD strongest 24h",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4811683977,
@@ -5491,7 +5491,7 @@
       "original_sl": 1.64608,
       "original_tp": 1.6408,
       "entry_reason": "Grade B+ Tactical: H1 BEAR trending + M15 3x upper-wick rejection at 1.64596 followed by bearish displacement below EMA20/50, Damiani TRADE, ADR 44.6%, EV +0.074R",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4810736734,
@@ -5517,7 +5517,7 @@
       "original_sl": 3660.33,
       "original_tp": 3683.5,
       "entry_reason": "Grade B+ Tactical: H1/M15 STRONG_TREND BULL, M15 bounce off EMA20/50 + Stoch oversold turn, ADR 49.5%, TimeMachine +0.047R, balances SELL skew",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4810736907,
@@ -5543,7 +5543,7 @@
       "original_sl": 174.193,
       "original_tp": 173.933,
       "entry_reason": "Grade B+ Tactical: H4/H1/M15 BEAR STRONG_TREND (ADX 41.2, Damiani TRADE), M15 EMA20 rejection candle, Kelly-sized 0.3% risk",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4808664664,
@@ -5569,7 +5569,7 @@
       "original_sl": 1650.0,
       "original_tp": 1618.0,
       "entry_reason": "Grade B+ Tactical: H4/H1/M15 BEAR strong trend (ADX 35, Damiani TRADE), pullback SELL LIMIT into VWAP/EMA20 zone (1640) targeting 1618 (2.2R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4804429141,
@@ -5595,7 +5595,7 @@
       "original_sl": 50634.5,
       "original_tp": 50915.0,
       "entry_reason": "H1 STRONG_TREND BULL + M15 above EMA20/50 + TimeMachine +0.291R, VIX -7.1% 1d",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4808223933,
@@ -5621,7 +5621,7 @@
       "original_sl": 60050.0,
       "original_tp": 60580.0,
       "entry_reason": "AI setup",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4807825336,
@@ -5647,7 +5647,7 @@
       "original_sl": 1666.6,
       "original_tp": 1631.4,
       "entry_reason": "H4/H1 BEAR aligned (ADX 34.7, Damiani TRADE), M15 spiked into EMA200 (1652.16) and rejected (1665.94 high), ADR 62.6%, EV +0.09R / MC +0.241R, tactical 0.5% size",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4807256215,
@@ -5673,7 +5673,7 @@
       "original_sl": 59332.49,
       "original_tp": 58170.13,
       "entry_reason": "H4/H1/M15 BEAR aligned (ADX 28.7, Damiani TRADE), ADR 39.8%, EV +0.138R, tactical 0.6% size due to 2.75x ATR extension from EMA20",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4806447545,
@@ -5699,7 +5699,7 @@
       "original_sl": 59673.26,
       "original_tp": 58720.0,
       "entry_reason": "H4/H1 BEAR (ADX 38.4), M15 below EMA20/50 & VWAP, Damiani TRADE, EV +0.42R, weekend tactical size",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4806384842,
@@ -5725,7 +5725,7 @@
       "original_sl": 59672.0,
       "original_tp": 59290.0,
       "entry_reason": "Grade B+ Tactical: H4/H1 BEAR (ADX 38.7), M15 counter-flow pullback to upper BB/sweep 59627 resistance, SL above sweep high, TP 2.0R near BB mid",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4806304751,
@@ -5751,7 +5751,7 @@
       "original_sl": 59562.64,
       "original_tp": 59045.72,
       "entry_reason": "H4/H1/M15 BEAR aligned, pullback into M15 EMA50/SwingH20 resistance, EV +0.272R, ADR 39%",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4805604096,
@@ -5777,7 +5777,7 @@
       "original_sl": 59870.0,
       "original_tp": 58750.0,
       "entry_reason": "H4/H1/M15 BEAR aligned, EMA20 pullback rejected, crowded long (L:S 2.89), ADR 31.8%",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4804467006,
@@ -5803,7 +5803,7 @@
       "original_sl": 60509.61,
       "original_tp": 59275.66,
       "entry_reason": "H4 BEAR + M15 STRONG_TREND (ADX 39.5, chop 36.7) pullback to EMA20 rejected at 60480 with 16:45 bearish displacement; +0.212R EV, balances BUY skew",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4801507903,
@@ -5829,7 +5829,7 @@
       "original_sl": 7296.0,
       "original_tp": 7338.0,
       "entry_reason": "H1 BULL STRONG (ADX 31) + M15 pullback held M15 EMA20 7313 with bullish reversal bar; LIMIT deeper into value zone, SL beyond M15 swing low 7298.55, TP under day high 7334/ADR room 35%",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4801599874,
@@ -5855,7 +5855,7 @@
       "original_sl": 61358.1,
       "original_tp": 61760.0,
       "entry_reason": "Grade B+ Tactical: H1/M15 BULL (ADX 35.1) pullback to 16% range & EMA20 value zone, ADR 51.1%",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4799589002,
@@ -5881,7 +5881,7 @@
       "original_sl": 84.8,
       "original_tp": 85.62,
       "entry_reason": "H1/M15 BULL strong trend (ADX 47.0/41.1), fresh ADR 59.1%, positive EV +0.20R, pullback LIMIT at M15 EMA20 zone (85.12) after spike to 85.98",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4799586925,
@@ -5907,7 +5907,7 @@
       "original_sl": 50675.0,
       "original_tp": 50788.0,
       "entry_reason": "H1/M15 BULL strong trend (ADX 38.8), fresh ADR 34.3%, 68% lower wick bounce off 50702 support, positive EV/TimeMachine, tactical 0.4% risk",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4799005475,
@@ -5933,7 +5933,7 @@
       "original_sl": 61180.0,
       "original_tp": 61680.0,
       "entry_reason": "M15 BULL higher-low pullback above EMA20 and VWAP, tight spread, positive TimeMachine/Bayesian EV, tactical 0.5% risk",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4797329709,
@@ -5959,7 +5959,7 @@
       "original_sl": 3575.5,
       "original_tp": 3544.0,
       "entry_reason": "H4 BEAR + M15 breakdown below 15-bar low (3563.77), hawkish Fed & strong USD/US10Y, SELL LIMIT pullback to broken support/EMA20, tactical 0.5% risk",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4797329623,
@@ -5985,7 +5985,7 @@
       "original_sl": 84.297,
       "original_tp": 85.1,
       "entry_reason": "H1 STRONG_TREND BULL (ADX 43.6) + M15 pullback to 84.58 above EMA20, Saudi Jazan refinery strike catalyst, positive EV (+0.29R), tactical 0.5% risk",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4796987420,
@@ -6011,7 +6011,7 @@
       "original_sl": 60630.0,
       "original_tp": 59800.0,
       "entry_reason": "H4 BEAR + M15 breakdown below 15-bar low with Damiani TRADE, positive EV/TimeMachine, tactical 0.5% risk",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4796587316,
@@ -6037,7 +6037,7 @@
       "original_sl": 83.736,
       "original_tp": 84.348,
       "entry_reason": "Grade B+ Tactical BUY: H1/M15 STRONG_TREND BULL (ADX 42.9/31.2), Damiani TRADE, pullback to EMA20-EMA50/PDH value zone (21% range), SL 83.736 below SwingL20/YZ sigma, TP 84.348 (1.81R, EV +0.241R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4796085544,
@@ -6063,7 +6063,7 @@
       "original_sl": 1.097,
       "original_tp": 1.0992,
       "entry_reason": "Grade B+ Tactical BUY: H1 TRENDING BULL, Damiani TRADE, CHOP14 39.7, ADR 54%, pullback to EMA20/50 with 77% lower rejection wick at 1.09754, SL below 1.09712 swing low, TP at PDH 1.09922",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4796084008,
@@ -6089,7 +6089,7 @@
       "original_sl": 83.815,
       "original_tp": 84.55,
       "entry_reason": "Grade B+ Tactical BUY: H1/M15 STRONG_TREND BULL (ADX 38.9/34.9), Damiani TRADE, pullback to EMA20 (83.875) + strong bullish bounce, SL below structure 83.825, TP below SwingH20 84.618",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4794622345,
@@ -6115,7 +6115,7 @@
       "original_sl": 0.66262,
       "original_tp": 0.66383,
       "entry_reason": "Grade B+ Tactical BUY: M15 SwingL20 (0.66266) sweep & reject aligned with H1 BULL, AUD strongest (+0.705%), ADR 47.5%, EV +0.002R / TimeMachine +0.205R",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4795246920,
@@ -6141,7 +6141,7 @@
       "original_sl": 7222.4,
       "original_tp": 7244.5,
       "entry_reason": "H1/M15 BULL pullback to EMA20 (7227), ADR 26.2%, VR TRENDING (1.34), positive EV (+0.047R / MC +0.136R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4792452454,
@@ -6167,7 +6167,7 @@
       "original_sl": 7211.5,
       "original_tp": 7244.5,
       "entry_reason": "B+ Tactical Pullback BUY LIMIT at M15 EMA20/VWAP aligned with H1/M15 BULL (ADX 42.9, TimeMachine +0.116R, ADR 25.3%)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4791796137,
@@ -6193,7 +6193,7 @@
       "original_sl": 83.291,
       "original_tp": 84.095,
       "entry_reason": "Grade B+ Tactical BUY: H1/M15 BULL pullback into EMA20 with 83.317 sweep & reject, ADR 24.1%, EV +0.255R, TimeMachine +0.222R",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4790710485,
@@ -6219,7 +6219,7 @@
       "original_sl": 1.09676,
       "original_tp": 1.09895,
       "entry_reason": "Grade B+ Tactical: H1/M15 BULL pullback into EMA50/value zone (1.09684 sweep & bounce), ADR 10.1%, EV +0.189R, TimeMachine +0.243R, USD weakest 24h",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4790099213,
@@ -6245,7 +6245,7 @@
       "original_sl": 26142.42,
       "original_tp": 25836.82,
       "entry_reason": "Grade B+ Tactical: H4/H1 BEAR STRONG_TREND pullback reject near EMA200 (26011), SL above SwingH20 (26142.42), TP 25836.82 (1.33R, EV +0.224R, VIX 28.29 risk-off)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4788370217,
@@ -6271,7 +6271,7 @@
       "original_sl": 1660.75,
       "original_tp": 1620.0,
       "entry_reason": "B+ Tactical H4/H1 BEAR STRONG_TREND pullback into M15 EMA50 resistance (ADR 61.4%, VIX 33.66 risk-off, EV +0.136R, MC +0.35R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4787065994,
@@ -6297,7 +6297,7 @@
       "original_sl": 1673.0,
       "original_tp": 1635.0,
       "entry_reason": "B+ Tactical H4/H1 BEAR STRONG_TREND pullback into H1 EMA20/resistance (ADR 61.4%), risk-off VIX 34.78, positive EV +0.176R",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4785445992,
@@ -6323,7 +6323,7 @@
       "original_sl": 2.39132,
       "original_tp": 2.39662,
       "entry_reason": "B+ Tactical H4/H1 BULL pullback to M15 EMA20/50 (2.3941), TimeMachine EV +0.151R (61.3% TP-first), non-USD avoiding 20:30 USD Core PCE/GDP",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4784371434,
@@ -6349,7 +6349,7 @@
       "original_sl": 7117.7,
       "original_tp": 7076.45,
       "entry_reason": "H4/H1/M15 BEAR STRONG_TREND ADX 30.3 below EMA20/50/200, VIX 29.29 HIGH_STRESS risk-off, EV +0.204R",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4782785903,
@@ -6375,7 +6375,7 @@
       "original_sl": 88.17,
       "original_tp": 86.45,
       "entry_reason": "Grade B+ Tactical SELL LIMIT at M15 EMA20 pullback (H4/H1/M15 BEAR, ADR 40.2%, TimeMachine +0.199R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4781731359,
@@ -6401,7 +6401,7 @@
       "original_sl": 59353.89,
       "original_tp": 58414.84,
       "entry_reason": "H4/H1/M15 BEAR STRONG_TREND ADX 25.8, pullback rejection off EMA20/PDL, EV +0.324R, Risk-Off F&G 13",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4781066464,
@@ -6427,7 +6427,7 @@
       "original_sl": 26210.0,
       "original_tp": 25720.0,
       "entry_reason": "B+ Asia pullback SELL LIMIT at M15 breakdown/EMA20 zone (H4/H1/M15 BEAR aligned, VIX 26.36 risk-off, ADR 35.6%)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4779985024,
@@ -6453,7 +6453,7 @@
       "original_sl": 26235.0,
       "original_tp": 25985.0,
       "entry_reason": "B+ Asia pullback SELL LIMIT at M15 EMA20 (H4/H1/M15 BEAR aligned, VIX 26.36 risk-off, EV +0.20R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4777247261,
@@ -6479,7 +6479,7 @@
       "original_sl": 1704.59,
       "original_tp": 1655.11,
       "entry_reason": "H4/H1/M15 BEAR aligned, ADR 43.5% fresh, M15 squeeze & rejection below EMA20/50 at 1703-1704 (mc_ev +0.269R, Grade B+ Tactical 0.35%)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4778889841,
@@ -6505,7 +6505,7 @@
       "original_sl": 60250.47,
       "original_tp": 59259.29,
       "entry_reason": "H4/H1/M15 BEAR aligned, M15 pullback rejection below EMA20/50, EV +0.134R / MC +0.227R, tactical 0.4%",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4776148708,
@@ -6531,7 +6531,7 @@
       "original_sl": 2.00288,
       "original_tp": 2.00595,
       "entry_reason": "H4/H1/M15 BULL aligned (M15 ADX 22.8, Damiani TRADE), pullback to EMA20/50 value zone with mc_ev +0.328R (Grade B+ Tactical 0.4%)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4775144165,
@@ -6557,7 +6557,7 @@
       "original_sl": 87.118,
       "original_tp": 85.533,
       "entry_reason": "H4/H1 BEAR strong trend (ADX 37.9), M15 pullback to EMA50/VWAP +1.46z with upper-wick rejection, ADR 38%, +EV 0.185R",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4773984642,
@@ -6583,7 +6583,7 @@
       "original_sl": 173.845,
       "original_tp": 173.42,
       "entry_reason": "H4/H1 BEAR trend pullback to H1 EMA20 + M15/M5 sweep-reject at 173.821 & M5 EMA20 breakdown (ADR 58.6%, plan EV +0.06R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4764213933,
@@ -6609,7 +6609,7 @@
       "original_sl": 0.66452,
       "original_tp": 0.66232,
       "entry_reason": "MTF BEAR aligned H4/H1/M15 (ADX 25.8), M15 pullback rejection at EMA20, ADR 39.9%, EV +0.304R",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4761010785,
@@ -6635,7 +6635,7 @@
       "original_sl": 59181.78,
       "original_tp": 57861.98,
       "entry_reason": "H4/H1/M15 BEAR aligned; M15 EMA20 pullback reject at 59161 + M5 breakdown below EMA20; ADR 48.9%, EV +0.172R",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4745452603,
@@ -6661,7 +6661,7 @@
       "original_sl": 82.72,
       "original_tp": 81.15,
       "entry_reason": "H4/H1 BEAR trend aligned; H1 07:00 wicked into H1 EMA20 (82.494) & rejected; M15/M5 bearish displacement below M5 EMA20",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4745723126,
@@ -6687,7 +6687,7 @@
       "original_sl": 64250.0,
       "original_tp": 62450.0,
       "entry_reason": "H4/H1 BEAR aligned + H1 SWEEP_HIGH_REJECT at 63858 (1.35x vol) + M5 bearish rejection close; SL 64250 above H1 EMA50/M15 EMA200",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4744402983,
@@ -6713,7 +6713,7 @@
       "original_sl": 1.0979,
       "original_tp": 1.0938,
       "entry_reason": "AI setup",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4743935891,
@@ -6739,7 +6739,7 @@
       "original_sl": 45.66,
       "original_tp": 44.28,
       "entry_reason": "H4/H1/M15 BEAR STRONG_TREND aligned; pullback SELL LIMIT into M15 EMA20 (45.29) / 02:45 high (45.20), SL above 01:45 swing high (45.64) ~1x H1 ATR, TP 2.0R",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4744403392,
@@ -6765,7 +6765,7 @@
       "original_sl": 209.88,
       "original_tp": 208.88,
       "entry_reason": "AI setup",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4744223687,
@@ -6791,7 +6791,7 @@
       "original_sl": 50580.0,
       "original_tp": 50055.0,
       "entry_reason": "H4/H1 aligned BEAR strong trend (ADX 40.1/38.9), pullback limit to M15 EMA50 (50405) with SL above SwingH20 and H1 EMA20 (1x H1 ATR), targeting PDL 50055",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4738984313,
@@ -6817,7 +6817,7 @@
       "original_sl": 87.76,
       "original_tp": 87.02,
       "entry_reason": "H4/H1/M15 BEAR aligned pullback into H1 EMA20 (87.529) and M15 EMA50 (87.500), SL above H1 EMA50 (87.692), TP 87.02 (2.08R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4743272878,
@@ -6843,7 +6843,7 @@
       "original_sl": 63400.0,
       "original_tp": 60700.0,
       "entry_reason": "H4/H1/M15 BEAR aligned (H4 ADX 50.0, H1 ADX 26.7); M15 rejected SwingH 63234.29 & broke EMA20 with 83.3% bear impulse; SL 63400 above today_high & H1 EMA20 (1.58x H1 ATR), TP 60700 (2.0R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4743089792,
@@ -6869,7 +6869,7 @@
       "original_sl": 3766.0,
       "original_tp": 3719.8,
       "entry_reason": "H4/H1 BEAR STRONG_TREND, H1 01:00 bearish rejection below H1 EMA20 3759.26",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4742927975,
@@ -6895,7 +6895,7 @@
       "original_sl": 82.22,
       "original_tp": 80.72,
       "entry_reason": "H4/H1/M15 BEAR aligned (H1 ADX 35.1, RSI 35.4); M15 pullback rejected below EMA20 at 81.866, SL 82.22 above H1 EMA20 (82.067) & M15 swing high (82.132), TP 80.72 (2.0R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4742215690,
@@ -6921,7 +6921,7 @@
       "original_sl": 1786.0,
       "original_tp": 1705.0,
       "entry_reason": "H4/H1/M15 BEAR aligned, M15 EMA20 pullback rejection (76% bear body), SL above H4/M15 EMA20-50 & 1784.91 swing",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4742054502,
@@ -6947,7 +6947,7 @@
       "original_sl": 7382.0,
       "original_tp": 7252.0,
       "entry_reason": "H4/H1/M15 BEAR STRONG_TREND (ADX>31), M15 rejected H1 EMA20 (7363.32) and holding below M15 EMA20",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4738983889,
@@ -6973,7 +6973,7 @@
       "original_sl": 1.2267,
       "original_tp": 1.2214,
       "entry_reason": "H4/H1 BEAR aligned; M15 09:00 and 09:45 rejected 1.2255 resistance at H1 EMA50, SL above H1 swing high 1.22654, TP 1.2214 (2.0R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4741694161,
@@ -6999,7 +6999,7 @@
       "original_sl": 27210.0,
       "original_tp": 26480.0,
       "entry_reason": "H4/H1/M15 BEAR aligned, M15 rejected bounce at 27035, SL above H1 EMA20",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4739961518,
@@ -7025,7 +7025,7 @@
       "original_sl": 1.0989,
       "original_tp": 1.0947,
       "entry_reason": "H4/H1/M15 BEAR aligned (H1 ADX 40.0), SELL LIMIT pullback to M15 EMA50 zone 1.09750, SL 1.09890 above H1 EMA20 & SwingH20 (1.26x H1 ATR), TP 1.09470 (2.0R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4730868105,
@@ -7051,7 +7051,7 @@
       "original_sl": 0.6749,
       "original_tp": 0.6708,
       "entry_reason": "H4/H1/M15 BEAR aligned; M15 swept H1 EMA20 (0.67413) & rejected bearish; SL at today_high (1.5x H1 ATR), TP 0.6708 (2.0R, within ADR)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4736305990,
@@ -7077,7 +7077,7 @@
       "original_sl": 91.45,
       "original_tp": 89.7,
       "entry_reason": "H4/H1/M15 BEAR aligned pullback to M15 EMA20/50 below H1 EMA20, SL above H1 EMA20 & swing high 91.257, targeting PDL 89.70 (2.5R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4738204982,
@@ -7103,7 +7103,7 @@
       "original_sl": 1.629,
       "original_tp": 1.6365,
       "entry_reason": "H4/H1 BULL trend pullback to H4 EMA20 / today_open demand zone below H1 EMA50, SL below PDL, TP above PDH (2.41R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4737849933,
@@ -7129,7 +7129,7 @@
       "original_sl": 7396.0,
       "original_tp": 7295.0,
       "entry_reason": "H4/H1/M15 aligned BEAR + M15 volatility squeeze coil under EMA20, SL above H1 EMA20 (>1x H1 ATR), TP ahead of PDL 7293.1",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4736305893,
@@ -7155,7 +7155,7 @@
       "original_sl": 2.397,
       "original_tp": 2.406,
       "entry_reason": "H4/H1/M15 BULL aligned pullback to 2.4000 support above today_low 2.39727, targeting PDH breakout 2.4060 (2.0R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4730157725,
@@ -7181,7 +7181,7 @@
       "original_sl": 107.62,
       "original_tp": 107.0,
       "entry_reason": "H4/H1/M15 BEAR aligned; H1 RSI 27.5 oversold bounce toward M15 EMA20/50 (107.35-107.43); SL 107.62 above today_high 107.57 (2.7x M15 ATR); TP 107.00 (RR 1.58)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4727540012,
@@ -7207,7 +7207,7 @@
       "original_sl": 3892.0,
       "original_tp": 3833.0,
       "entry_reason": "Aligned H4/H1/M15 BEAR pullback SELL LIMIT into H1 EMA20/M15 EMA50 (3866); SL 3892 above H1 swing high 3889.06; TP 3833 above H4 support 3832.19",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4734028599,
@@ -7233,7 +7233,7 @@
       "original_sl": 65000.0,
       "original_tp": 62750.0,
       "entry_reason": "H4/H1/M15/M5 BEAR aligned; pullback limit into M15 EMA20 / 16:00 resistance (64250), SL 65000 above H1 EMA20/50 (1.2x H1 ATR), TP 62750 (2.0R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4730868232,
@@ -7259,7 +7259,7 @@
       "original_sl": 1.9968,
       "original_tp": 2.0058,
       "entry_reason": "H4/H1 BULL; M15 liquidity sweep low 1.99939 & reclaim above H1 EMA20/PDH; limit pullback retest above today_open, SL below today_low/H1 EMA50, TP 2.0058 (2.21R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4734157766,
@@ -7285,7 +7285,7 @@
       "original_sl": 27240.0,
       "original_tp": 26620.0,
       "entry_reason": "H4/H1/M15 BEAR aligned; M15 EMA20 pullback zone 27040 with SL 27240 above H1 EMA20 (2.1R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4730233561,
@@ -7311,7 +7311,7 @@
       "original_sl": 65220.0,
       "original_tp": 63850.0,
       "entry_reason": "H4/H1/M15 BEAR aligned; pullback limit at M15/H1 EMA20 confluence (64743/64803), SL above today_high 65146, TP above PDL 63826 (1.74R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4731133796,
@@ -7337,7 +7337,7 @@
       "original_sl": 91.32,
       "original_tp": 89.65,
       "entry_reason": "H4/H1 BEAR aligned; M15 09:30 swept H1 EMA20 (91.03) up to 91.219 and printed SWEEP_HIGH_REJECT, M15 09:45 lower high 90.99; SL 91.32 above sweep high 91.219 (1.55x M15 ATR), TP 89.65 above H4 sl20 89.564 (2.63R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4730157614,
@@ -7363,7 +7363,7 @@
       "original_sl": 90.92,
       "original_tp": 89.58,
       "entry_reason": "H4/H1/M15 BEAR aligned; H1 RSI 23.2 oversold pullback into M15 swing high / today_open 90.40-90.49; SL 90.92 above M15 EMA50 (90.72) & today_high; TP 89.58 above H4 swing low 89.564 (RR 1.58)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4728845434,
@@ -7389,7 +7389,7 @@
       "original_sl": 27425.0,
       "original_tp": 27135.0,
       "entry_reason": "H4/H1/M15 BEAR aligned, M15 pullback rejected off EMA50 (27385.88) with bearish candle 01:45, SL 27425 above swing high + ~1.3x M15 ATR, TP 27135 front-running H4 swing low 27127.9 (1.80R)",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4727022737,
@@ -7415,7 +7415,7 @@
       "original_sl": 92.42,
       "original_tp": 90.12,
       "entry_reason": "H4/H1/M15 BEAR aligned (H4 RSI 41.8); M15 pullback to 92.28 rejected below EMA20 (92.35) with lower highs (92.26/92.06/91.84), targeting H4 swing low 90.06",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4726884940,
@@ -7441,7 +7441,7 @@
       "original_sl": 3871.0,
       "original_tp": 3832.5,
       "entry_reason": "H4/H1/M15 BEAR aligned; M15 rejected EMA200 at 3889 and EMA20/50 at 3868.4 then broke 3861.14 support to 3858",
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4725100664,
@@ -7467,7 +7467,7 @@
       "original_sl": null,
       "original_tp": null,
       "entry_reason": null,
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4725046151,
@@ -7493,7 +7493,7 @@
       "original_sl": null,
       "original_tp": null,
       "entry_reason": null,
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4724984903,
@@ -7519,7 +7519,7 @@
       "original_sl": null,
       "original_tp": null,
       "entry_reason": null,
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4724344810,
@@ -7545,7 +7545,7 @@
       "original_sl": null,
       "original_tp": null,
       "entry_reason": null,
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4724339509,
@@ -7571,7 +7571,7 @@
       "original_sl": null,
       "original_tp": null,
       "entry_reason": null,
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4723773624,
@@ -7597,7 +7597,7 @@
       "original_sl": null,
       "original_tp": null,
       "entry_reason": null,
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4722560892,
@@ -7623,7 +7623,7 @@
       "original_sl": null,
       "original_tp": null,
       "entry_reason": null,
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4722681161,
@@ -7649,7 +7649,7 @@
       "original_sl": null,
       "original_tp": null,
       "entry_reason": null,
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4722536898,
@@ -7675,7 +7675,7 @@
       "original_sl": null,
       "original_tp": null,
       "entry_reason": null,
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     },
     {
       "position_id": 4722550594,
@@ -7701,7 +7701,7 @@
       "original_sl": null,
       "original_tp": null,
       "entry_reason": null,
-      "updated_ts": "2026-12-02T13:10:59+07:00"
+      "updated_ts": "2026-12-02T13:11:20+07:00"
     }
   ],
   "lessons": [
