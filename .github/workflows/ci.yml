@@ -179,3 +179,28 @@ jobs:
 
           print(f"Secret scan passed: no obvious secrets in {scanned} text files.")
           PY
+
+  gate:
+    name: Repository gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run repository gate
+        run: python scripts/check.py
+
+      - name: Check whitespace
+        run: |
+          if git rev-parse -q --verify HEAD^ >/dev/null; then
+            git diff --check HEAD^ HEAD
+          fi
